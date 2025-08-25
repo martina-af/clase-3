@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8" />
+        <title>Herramientas Computacionales</title>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/2.0.4/p5.min.js" integrity="sha512-rOTpdy9fXlcLeLxPj5H4pof51FAx2lVK8Soexk8yTek9wrenwm56MKT2VddH8GCDd4a2js2i4GwezlUkbGdVQg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Great+Vibes&family=Zilla+Slab:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
+        <style>
+            html,
+            body {
+                margin: 0;
+                padding: 0;
+                background: rgb(196, 192, 255);
+                 font-family: "Zilla Slab", serif;
+            }
+
+            h1 {
+                text-wrap: balance;
+            }
+
+            canvas {
+                display: block;
+                text-align: center;
+            }
+
+            main {
+                position: fixed;
+                top: 50%;
+                left: 50%;
+                transform: translate(-50%, -50%);
+                width: min(90vw, 900px);
+                background: rgba(255, 255, 255, 0.25);
+                box-shadow: 0 0 5px rgba(0, 0, 0, 0.25);
+                border-radius: 10px;
+            }
+
+            main > div {
+                width: 46%;
+                margin: 2%;
+                float: left;
+            }
+
+            @media (orientation: portrait) {
+                main > div {
+                    width: 96%;
+                    margin: 2%;
+                    float: none;
+                }
+            }
+
+            canvas {
+                border-radius: 10px;
+            }
+
+            span {
+                text-decoration: underline;
+            }
+        </style>
+    </head>
+    <body>
+        <main>
+            <div>
+               <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 18 16.4" style="enable-background:new 0 0 18 16.4;" xml:space="preserve">
+<style type="text/css">
+	.st0{fill:#FFFFFF;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+	.st1{fill:#FFFFFF;}
+</style>
+<path d="M4.7,1.9C6.5,3.2,8.5,6,9.2,7.5c0.7-1.5,2.7-4.3,4.5-5.7c1.3-1,3.5-1.8,3.5,0.7c0,0.5-0.3,4.1-0.4,4.7
+	c-0.6,2-2.7,2.6-4.5,2.2c3.2,0.6,4.1,2.4,2.3,4.2c-3.4,3.5-4.9-0.9-5.2-2c-0.1-0.2-0.1-0.3-0.1-0.2c0-0.1,0,0-0.1,0.2
+	c-0.4,1.1-1.9,5.4-5.2,2C2.2,11.8,3,10,6.3,9.4c-2,0.4-4.1-0.1-4.6-2.2C1.5,6.6,1.2,3,1.2,2.5C1.2,0.1,3.4,0.9,4.7,1.9z"/>
+<path class="st0" d="M5.1,13.9c1,0.6,2.3,0.4,2.9-0.7c0.2-0.4,0.5-1.3,0.2-2.3c-0.2,0.5-0.8,0.4-0.8,0.4c0.8-0.6,0.7-2.1-0.1-2.8
+	C7,9.2,6.7,9.9,5.6,10.1c-0.6,0.1-1.1,0.5-1.4,1.1C3.5,12.2,4,13.4,5.1,13.9 M5.2,13.6c-0.5-0.3-0.8-0.9-0.5-1.4
+	c0.1-0.2,0.4-0.6,0.9-0.7c-0.2,0.2,0,0.5,0,0.5c0.1-0.5,0.7-0.9,1.3-0.8c-0.2,0.3-0.4,0.6-0.2,1.1c0.1,0.3,0.1,0.6-0.1,0.9
+	C6.4,13.8,5.8,13.9,5.2,13.6"/>
+<path class="st0" d="M13.5,14c1-0.6,1.5-1.7,0.9-2.8c-0.3-0.6-0.9-1-1.4-1.1c-1.1-0.2-1.5-0.8-1.7-1.5c-0.9,0.7-0.9,2.2-0.2,2.8
+	c0,0-0.6,0.1-0.8-0.4c-0.3,1,0,1.9,0.3,2.3C11.2,14.5,12.4,14.6,13.5,14 M13.3,13.7c-0.5,0.3-1.1,0.2-1.4-0.3
+	c-0.2-0.3-0.2-0.6-0.1-0.9c0.2-0.5,0-0.8-0.2-1.1c0.5-0.2,1.2,0.3,1.3,0.8c0,0,0.2-0.3,0-0.5c0.5,0.1,0.8,0.5,0.9,0.7
+	C14,12.9,13.8,13.4,13.3,13.7"/>
+<path class="st1" d="M6.4,4.1c0.1,0,0.2,0,0.2,0.1l0.8,1.1c0.1,0.1,0,0.2,0,0.2c0,0,0,0,0,0L5.5,6.2l0.8,1c0.1,0.1,0,0.2,0,0.2
+	c0,0-0.1,0-0.1,0l-3.9,0c-0.1,0-0.2-0.1-0.2-0.2c0-0.1,0-0.1,0.1-0.2l2-0.7L3.5,5.5c-0.1-0.1,0-0.2,0-0.2c0,0,0,0,0,0L6.4,4.1z"/>
+<path class="st1" d="M14.8,5.2C14.8,5.2,14.8,5.2,14.8,5.2c0.1,0.1,0.1,0.2,0.1,0.3l-0.7,0.9l2,0.7c0.1,0,0.1,0.1,0.1,0.2
+	c0,0.1-0.1,0.2-0.2,0.2l-3.9,0c0,0-0.1,0-0.1,0c-0.1-0.1-0.1-0.2,0-0.2l0.8-1L11,5.5c0,0,0,0,0,0c-0.1-0.1-0.1-0.2,0-0.2l0.8-1.1
+	c0-0.1,0.1-0.1,0.2-0.1L14.8,5.2z"/>
+</svg>
+
+                <h1>Hola, yo soy Martina Araos <span id="nombre"></span></h1>
+                <p>En la asignatura de Herramientas Computacionales espero aprender muchas cosas <span id="aprendizaje"></span>.</p>
+                <h2>Tengo compañeres que esperan aprender:</h2>
+                <ol>
+                    <li>
+                        <img src="https://camo.githubusercontent.com/cb46950dddc043e399da694048fb3dd56da3ee07e7c8d6644e6714daaf3e6837/68747470733a2f2f7563616d7075732e756368696c652e636c2f642f722f7573756172696f2f64342f64346133623638323531636461656564633865663963376338653532396331302f70657266696c2f63376339353430303964363234353466343064613664663864643065383665642e6a7067" />
+                        <a href="https://lenapereoso.github.io/oli/" target="_blank">Lena</a>
+                    </li>
+                    <li>
+                        <img src="https://camo.githubusercontent.com/4fa287f3f51cff0c3d66123993ff46f1fe643317b04bb20ca845f1fa5b7af6fd/68747470733a2f2f7563616d7075732e756368696c652e636c2f642f722f7573756172696f2f34302f34303830626637656539653666343636633635646236623466333061396238342f70657266696c2f36386362383062313266383463643933643039316330323039613136313134302e6a7067" />
+                        <a href="https://bastich03.github.io/Clase_11_08/" target="_blank">Bastián</a>
+                    </li>
+                    <li>
+                        <img src="https://camo.githubusercontent.com/a167e8fc1b385d9b69562cdbdfa7e0b682df3ed7a877fa5e20b4f5c1807632b3/68747470733a2f2f7563616d7075732e756368696c652e636c2f642f722f7573756172696f2f64312f64313631633364303238366438336562323734623037623331396632363331322f70657266696c2f34303861363131636539316231353265626264346532383564623232363434382e6a7067" />
+                        <a href="https://carolmabel.github.io/clase1/" target="_blank">Carol</a>
+                    </li>
+                </ol>
+            </div>
+            <div id="pecinco"></div>
+        </main>
+        <script>
+            var valor = document.getElementById("pecinco").offsetWidth;
+
+            window.addEventListener("resize", function () {
+                valor = document.getElementById("pecinco").offsetWidth;
+            });
+
+           // Click and drag the mouse to view the scene from different angles.
+
+function setup() {
+  createCanvas(valor, valor, WEBGL);
+
+  describe('A white torus on a gray background.');
+}
+
+function draw() {
+  background(196, 192, 255);
+
+  // Enable orbiting with the mouse.
+  orbitControl();
+// Turn on an ambient light.
+  ambientLight(200);
+
+  // Get the mouse's coordinates.
+  let mx = mouseX - 50;
+  let my = mouseY - 50;
+
+  // Turn on a white point light that follows the mouse.
+  pointLight(255, 255, 255, mx, my, 50);
+
+  // Style the spheres.
+  noStroke();
+  fill(30, 30, 255);
+  specularMaterial(255);
+  shininess(20);
+
+  // Draw the torus.
+  // Set its radius to 30 and tubeRadius to 15.
+  // Set its detailX to 5.
+  torus(30, 15, 5);
+}
+
+            function windowResized() {
+                resizeCanvas(valor, valor);
+            }
+        </script>
+    </body>
+</html>
